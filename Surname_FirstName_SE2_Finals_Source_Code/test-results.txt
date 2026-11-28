@@ -1,0 +1,6 @@
+TC-01 PASS | Keyboard stock: 10 to 8
+TC-02 PASS | Insufficient stock; mice remain 15
+TC-03 PASS | Keyboard stock: 8 to 10; Returned
+TC-04 PASS | Student name is required.
+TC-05 PASS | Item already returned; stock remains 10
+Extra PASS | Invalid quantities rejected
